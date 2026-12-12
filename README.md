@@ -3,7 +3,7 @@
 <p align="center"><a href="#stack">Stack</a> · <a href="#formação">Formação</a> · <a href="#contato">Contato</a></p>
 
 <p align="center">
-  <img src="assets/terminal.svg?v=2" width="850" alt="Terminal: Felipe Lopes, desenvolvimento de software, automações e IA aplicada">
+  <img src="assets/felipe-terminal-stack.svg" width="850" alt="Terminal: Felipe Lopes, desenvolvimento de software, automações e IA aplicada">
 </p>
 
 ## Stack
